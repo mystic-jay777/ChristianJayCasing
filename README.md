@@ -1,7 +1,7 @@
 # ChristianJayCasing
 BS Computer Science Student at New Era University
 
-<img width="678" height="800" alt="image" src="https://github.com/user-attachments/assets/916fc9c0-7293-4313-b1f5-3b1277d79ee9" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/916fc9c0-7293-4313-b1f5-3b1277d79ee9" />
 
 
 
